@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Letter to Nabila ❤️</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Marhey:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating hearts (canvas) -->
+  <canvas id="hearts" aria-hidden="true"></canvas>
+
+  <!-- Soft gradient blobs (CSS) -->
+  <div class="blobs" aria-hidden="true">
+    <span class="blob blob--1"></span>
+    <span class="blob blob--2"></span>
+    <span class="blob blob--3"></span>
+  </div>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <div class="logo" aria-label="Mohamed and Nabila">
+        <span class="logo__heart">❤</span>
+        <span class="logo__text">Mohamed × Nabila</span>
+      </div>
+
+      <nav class="nav" aria-label="Links">
+        <a href="#moments">Our Moments</a>
+        <a href="#final">Final Message</a>
+      </nav>
+
+      <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav-mobile" id="navMobile" aria-hidden="true">
+      <a href="#moments">Our Moments</a>
+      <a href="#final">Final Message</a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__inner">
+
+        <div class="hero__text">
+          <p class="tag reveal" data-reveal="fade">I made this page myself… because you deserve it</p>
+
+          <h1 class="title reveal" data-reveal="up">
+            Nabila… You Are My Beautiful Destiny <span class="emoji">❤️</span>
+          </h1>
+
+          <p class="subtitle reveal" data-reveal="up" data-reveal-delay="120">
+            Every time I look at you… life feels calmer, sweeter, and more real.
+            <br>
+            You are not just love… you are home.
+          </p>
+
+          <div class="hero__actions reveal" data-reveal="up" data-reveal-delay="220">
+            <button class="btn btn--main" id="openLetter">
+              Open My Letter
+              <span class="shine" aria-hidden="true"></span>
+            </button>
+
+            <button class="btn btn--soft" id="sparkBtn">
+              Send Hearts
+            </button>
+          </div>
+
+          <div class="mini reveal" data-reveal="fade" data-reveal-delay="320">
+            <div class="mini__box">
+              <span class="mini__num">1</span>
+              <span class="mini__label">Nabila</span>
+            </div>
+            <div class="mini__box">
+              <span class="mini__num">∞</span>
+              <span class="mini__label">Love</span>
+            </div>
+            <div class="mini__box">
+              <span class="mini__num">Always</span>
+              <span class="mini__label">Together</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Decorative card (CSS only) -->
+        <aside class="hero__card reveal" data-reveal="fade" data-reveal-delay="160">
+          <div class="card">
+            <div class="card__top">
+              <span class="pill">No Images</span>
+              <span class="pill pill--gold">Romantic</span>
+            </div>
+
+            <div class="big-heart" aria-hidden="true"></div>
+
+            <h3 class="card__title">Nabila…</h3>
+            <p class="card__text">
+              If love were a word… you would be its meaning.
+              <br>
+              And if love were a road… you would be its destination.
+            </p>
+
+            <div class="sig">— Mohamed</div>
+          </div>
+        </aside>
+
+      </div>
+
+      <div class="scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="mouse"></div>
+      </div>
+    </section>
+
+    <!-- MOMENTS -->
+    <section class="section" id="moments">
+      <div class="wrap">
+        <div class="head reveal" data-reveal="up">
+          <h2>Our Beautiful Moments</h2>
+          <p>Every moment with you… became a memory unlike anything else.</p>
+        </div>
+
+        <div class="moments">
+          <article class="moment reveal" data-reveal="right">
+            <div class="moment__icon">✨</div>
+            <div class="moment__body">
+              <h3>Our First Meeting</h3>
+              <p>From that moment… my heart learned what peace truly means.</p>
+            </div>
+          </article>
+
+          <article class="moment reveal" data-reveal="left">
+            <div class="moment__icon">🌙</div>
+            <div class="moment__body">
+              <h3>Our First Long Talk</h3>
+              <p>It felt like time stopped… because your voice was more beautiful than everything.</p>
+            </div>
+          </article>
+
+          <article class="moment reveal" data-reveal="right">
+            <div class="moment__icon">🌹</div>
+            <div class="moment__body">
+              <h3>The First Time I Missed You</h3>
+              <p>I realized your absence is not time… it is emptiness.</p>
+            </div>
+          </article>
+
+          <article class="moment reveal" data-reveal="left">
+            <div class="moment__icon">💍</div>
+            <div class="moment__body">
+              <h3>Our First Shared Dream</h3>
+              <p>The day I told myself: this woman… will be my destiny.</p>
+            </div>
+          </article>
+
+          <article class="moment reveal" data-reveal="right">
+            <div class="moment__icon">🤍</div>
+            <div class="moment__body">
+              <h3>Today</h3>
+              <p>I still love you… but deeper, truer, and more beautifully.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="section section--final" id="final">
+      <div class="wrap">
+        <div class="final reveal" data-reveal="up">
+          <h2>Nabila…</h2>
+          <p>
+            If I had to choose you again…
+            <br>
+            I would choose you without hesitation.
+            <br><br>
+            I love you because you are you…
+            <br>
+            Not because the world is beautiful… but because you made it beautiful.
+          </p>
+
+          <button class="btn btn--main" id="openLetter2">
+            Read My Letter Again
+            <span class="shine" aria-hidden="true"></span>
+          </button>
+
+          <div class="seal" aria-hidden="true">
+            <span>❤</span>
+          </div>
+
+          <p class="tiny">Made with love — Mohamed to Nabila ❤️</p>
+        </div>
+      </div>
+
+      <div class="glow" aria-hidden="true"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="wrap">
+        <p>© <span id="year"></span> Mohamed × Nabila</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- LETTER MODAL -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__bg" data-close="true"></div>
+
+    <div class="modal__box" role="document">
+      <button class="x" id="close" aria-label="Close">✕</button>
+
+      <h3>My Letter to You, Nabila</h3>
+
+      <div class="letter" id="letter">
+        <p>
+          Nabila…
+          <br><br>
+          I don’t know how to explain something very simple:
+          <br>
+          Your presence in my life is not a detail… it is a blessing.
+          <br><br>
+          I love you because you are honest… because you are beautiful… because you are kind…
+          <br>
+          And because when you smile… the world becomes lighter.
+          <br><br>
+          I promise you I will be a man worthy of your heart.
+          <br>
+          And I promise I will never let go of your hand… even when we get tired.
+          <br><br>
+          I love you, Nabila.
+          <br>
+          — Mohamed ❤️
+        </p>
+      </div>
+
+      <div class="modal__actions">
+        <button class="btn btn--soft" id="copy">Copy Letter</button>
+        <button class="btn btn--main" id="close2">
+          Close
+          <span class="shine" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <p class="hint">Press <kbd>Esc</kbd> to close.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
